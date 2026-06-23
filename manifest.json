@@ -1,0 +1,12 @@
+{
+  "owner": "local",
+  "name": "lmstudio-rss",
+  "type": "plugin",
+  "runner": "node",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "icon": "thumbnail.png",
+  "license": "MIT",
+  "description": "RSS/Atom feed reader for LM Studio. Subscribe to feeds, fetch entries, search within feeds, and stay up to date with your favorite sources.",
+  "categories": ["tools"]
+}
